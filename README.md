@@ -1,70 +1,127 @@
-# Getting Started with Create React App
+# 🧩 Assignment 5 — React API Integration with Axios
 
-This project was bootstrapped with [Create React App](https://github.com/facebook/create-react-app).
+# 📌 Project Title
 
-## Available Scripts
+Public API Data Viewer (React JS)
 
-In the project directory, you can run:
+---
 
-### `npm start`
+# 📖 Project Description
 
-Runs the app in the development mode.\
-Open [http://localhost:3000](http://localhost:3000) to view it in your browser.
+This project is a **Public API Data Viewer** built using **React JS** and **Axios**.
+The application fetches data from a public API and displays it in a **responsive card layout**.
 
-The page will reload when you make changes.\
-You may also see any lint errors in the console.
+---
 
-### `npm test`
+# 🛠️ Technologies Used
 
-Launches the test runner in the interactive watch mode.\
-See the section about [running tests](https://facebook.github.io/create-react-app/docs/running-tests) for more information.
+* React JS
+* Axios
+* JavaScript (ES6)
+* CSS3
+* Responsive Design (Media Queries)
 
-### `npm run build`
+---
 
-Builds the app for production to the `build` folder.\
-It correctly bundles React in production mode and optimizes the build for the best performance.
+# ✨ Features
 
-The build is minified and the filenames include the hashes.\
-Your app is ready to be deployed!
+* Fetch data from Public API
+* Axios API integration
+* useEffect for API calls
+* Loading state while fetching
+* Error handling
+* Responsive card layout
+* Modern UI design
+* Dynamic rendering using JSX
 
-See the section about [deployment](https://facebook.github.io/create-react-app/docs/deployment) for more information.
+---
 
-### `npm run eject`
+# 📋 Requirements Implemented
 
-**Note: this is a one-way operation. Once you `eject`, you can't go back!**
+✔ Fetch data from public API using Axios
+✔ Use useEffect for API calls
+✔ Display fetched data dynamically
+✔ Show loading state
+✔ Handle error state
+✔ Organize API logic inside component
 
-If you aren't satisfied with the build tool and configuration choices, you can `eject` at any time. This command will remove the single build dependency from your project.
+---
 
-Instead, it will copy all the configuration files and the transitive dependencies (webpack, Babel, ESLint, etc) right into your project so you have full control over them. All of the commands except `eject` will still work, but they will point to the copied scripts so you can tweak them. At this point you're on your own.
+# 🎯 Learning Outcomes
 
-You don't have to ever use `eject`. The curated feature set is suitable for small and middle deployments, and you shouldn't feel obligated to use this feature. However we understand that this tool wouldn't be useful if you couldn't customize it when you are ready for it.
+* Axios integration in React
+* useEffect lifecycle understanding
+* Asynchronous data handling
+* Error & loading state management
+* API-driven UI rendering
+* Responsive UI design
 
-## Learn More
+---
 
-You can learn more in the [Create React App documentation](https://facebook.github.io/create-react-app/docs/getting-started).
+# 📁 Project Structure
 
-To learn React, check out the [React documentation](https://reactjs.org/).
+src/
 
-### Code Splitting
+App.js
+App.css
+index.js
 
-This section has moved here: [https://facebook.github.io/create-react-app/docs/code-splitting](https://facebook.github.io/create-react-app/docs/code-splitting)
+---
 
-### Analyzing the Bundle Size
+## 🚀 Installation & Setup
 
-This section has moved here: [https://facebook.github.io/create-react-app/docs/analyzing-the-bundle-size](https://facebook.github.io/create-react-app/docs/analyzing-the-bundle-size)
+1. Clone the repository
 
-### Making a Progressive Web App
+git clone https://github.com/QSBalouch/public_api_data_viewer-.git
 
-This section has moved here: [https://facebook.github.io/create-react-app/docs/making-a-progressive-web-app](https://facebook.github.io/create-react-app/docs/making-a-progressive-web-app)
+2. Navigate to project folder
 
-### Advanced Configuration
+cd public_api_data_viewer
 
-This section has moved here: [https://facebook.github.io/create-react-app/docs/advanced-configuration](https://facebook.github.io/create-react-app/docs/advanced-configuration)
+3. Install dependencies
 
-### Deployment
+npm install
 
-This section has moved here: [https://facebook.github.io/create-react-app/docs/deployment](https://facebook.github.io/create-react-app/docs/deployment)
+4. Start the development server
 
-### `npm run build` fails to minify
+npm start
 
-This section has moved here: [https://facebook.github.io/create-react-app/docs/troubleshooting#npm-run-build-fails-to-minify](https://facebook.github.io/create-react-app/docs/troubleshooting#npm-run-build-fails-to-minify)
+5. Open browser and visit
+
+http://localhost:3000
+
+---
+
+# 🌐 API Used
+
+JSON Placeholder Public API
+
+https://jsonplaceholder.typicode.com/users
+
+---
+
+# 🔄 Application Flow
+
+1. Component loads
+2. useEffect triggers API call
+3. Axios fetches data
+4. Loading state displayed
+5. Data rendered dynamically
+6. Error handled if API fails
+
+---
+
+# 🎨 UI Features
+
+* Gradient background
+* Card layout
+* Hover animation
+* Clean typography
+* Responsive grid layout
+* Soft shadows
+
+---
+
+# 📌 Conclusion
+
+This project demonstrates how to integrate APIs in React using Axios, manage loading and error states, and build a responsive UI using modern CSS.
